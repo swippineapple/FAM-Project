@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terimakasih</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Georgia', 'serif'],
+            sans: ['Arial', 'sans-serif'],
+          },
+          colors: {
+            darkBg: '#0e0e11',
+            cardBg: '#1a1a20',
+            cardHover: '#211a2e',
+            accentPurple: '#c9a7ff',
+            accentPink: '#ff8fab',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-darkBg text-[#f5f5f5] font-serif overflow-x-hidden antialiased selection:bg-accentPurple selection:text-darkBg">
+
+  <!-- LAGU -->
+  <audio id="lagu" loop>
+    <source src="d:\FAM Project\Lirik menanti kekasih ~rintihan kuntilanak.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- 1. PEMBUKA (HERO) -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-5 py-12 bg-[radial-gradient(circle_at_50%_20%,_#2a1a2e_0%,_#0e0e11_65%)]">
+    <small class="tracking-[4px] uppercase text-accentPurple font-sans text-xs sm:text-sm">
+      F. A. M.
+    </small>
+    
+    <h1 class="text-4xl sm:text-6xl md:text-7xl lg:text-[90px] leading-[1.05] md:leading-[0.95] my-5 font-normal">
+      Terima Kasih,<br>
+      <span class="text-accentPurple italic">Sudah Pergi.</span>
+    </h1>
+    
+    <p class="max-w-xl text-[#bbb] leading-relaxed text-base sm:text-lg px-2">
+      Kalau dulu kamu gak pergi, mungkin aku gak akan jadi seperti sekarang.
+    </p>
+    
+    <button 
+      onclick="toggleLagu(this)" 
+      class="mt-7 bg-accentPurple text-[#111] hover:bg-white transition-colors duration-300 px-6 py-3 rounded-full font-sans font-bold cursor-pointer text-xs sm:text-sm shadow-lg shadow-accentPurple/20 active:scale-95">
+      ▶ PUTAR LAGU
+    </button>
+    
+    <div class="mt-10 font-sans text-[11px] sm:text-xs tracking-[2px] text-gray-400 animate-bounce">
+      ↓ SCROLL KE BAWAH ↓
+    </div>
+  </section>
+
+  <!-- 2. ISI SURAT -->
+  <section class="max-w-3xl mx-auto my-16 md:my-24 px-6 sm:px-8 leading-[1.9] text-base sm:text-lg md:text-[18px]">
+    <h2 class="text-2xl sm:text-3xl md:text-[32px] mb-6 font-normal text-white">Hai,</h2>
+    
+    <p class="mb-5 text-[#ddd]">
+      Aku nulis ini bukan karena aku marah. Aku nulis ini karena aku <b class="text-white">bersyukur.</b>
+    </p>
+    
+    <p class="mb-5 text-[#ddd]">
+      Saat kamu memilih untuk pergi, aku akhirnya paham. <br class="hidden sm:inline"> 
+      Ternyata aku dan kamu gaakan pernah bisa jadi <i class="text-accentPurple">kita</i>.
+    </p>
+    
+    <p class="mb-5 text-[#ddd]">
+      Aku sakit? Jelas. 
+      <span class="bg-accentPurple text-darkBg px-2 py-0.5 rounded font-bold box-decoration-clone">
+        Itu alasan kenapa aku sempet <i>coba</i> lupain kamu lewat orang lain, tapi ternyata hati ga bisa bohong.
+      </span>
+    </p>
+    
+    <p class="mb-5 text-[#ddd]">
+      Dan aku sadar kalo cara itu terlalu kekanak-kanakan.
+    </p>
+    
+    <p class="mb-5 text-[#ddd]">
+      Jadi aku cari kesibukan saat sudah berada di lingkup yang berbeda dengan kamu. Aku sengaja menyibukkan diri. 
+      Dan saking sibuknya, sampai aku ga punya waktu untuk diri aku sendiri.
+    </p>
+    
+    <p class="text-[#ddd]">
+      Dan ini hasilnya.
+    </p>
+  </section>
+
+  <!-- 3. PRESTASI -->
+  <section class="py-8">
+    <div class="text-center text-xs sm:text-sm tracking-[4px] text-accentPurple font-sans px-4">
+      HASIL DARI RASA SAKIT ITU
+    </div>
+    
+    <h3 class="text-center text-2xl sm:text-3xl md:text-[38px] leading-snug mt-3 mb-10 md:mb-12 font-normal px-4">
+      Ini yang aku capai<br>saat coba melupakan memori itu.
+    </h3>
+
+    <!-- Grid Responsif: 1 kolom di HP, 2 kolom di Tablet, 3 kolom di Desktop -->
+    <div class="max-w-5xl mx-auto mb-20 px-5 sm:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Card 1 -->
+      <div class="bg-cardBg border border-[#2a2a33] rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-accentPurple hover:bg-cardHover flex flex-col justify-between">
+        <div>
+          <div class="text-3xl">🎓</div>
+          <h4 class="text-xl sm:text-[22px] leading-snug mt-4 mb-2 text-white">
+            Peringkat 1 dari 40 siswa dan meraih nilai tertinggi ke-2 dari 160 siswa
+          </h4>
+          <p class="text-[#aaa] leading-relaxed text-sm sm:text-[15px]">
+            Setiap hari belajar sambil nangis. Sekarang nilai raport aku jadi bukti kalau aku bisa bangkit.
+          </p>
+        </div>
+        <div>
+          <div class="grid grid-cols-2 gap-2 mt-5">
+            <img src="d:\FAM Project\prestasi 1.jpeg" alt="Dokumentasi 1" onclick="bukaFoto(this.src)" class="col-span-2 w-full h-36 sm:h-40 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\prestasi 2.jpeg" alt="Dokumentasi 2" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\prestasi 3.jpeg" alt="Dokumentasi 3" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+          </div>
+          <span class="inline-block mt-4 font-sans text-[11px] tracking-wider bg-[#2a2a33] text-gray-300 px-3 py-1.5 rounded-full">
+            PRESTASI 1
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-cardBg border border-[#2a2a33] rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-accentPurple hover:bg-cardHover flex flex-col justify-between">
+        <div>
+          <div class="text-3xl">💼</div>
+          <h4 class="text-xl sm:text-[22px] leading-snug mt-4 mb-2 text-white capitalize">
+            top 14 siswa terbaik dari 1.700 siswa
+          </h4>
+          <p class="text-[#aaa] leading-relaxed text-sm sm:text-[15px]">
+            Kalo dulu aku cuma bisa berdiri sebagai penonton. Sekarang aku berdiri diantara 1.700 siswa sebagai seorang pemimpin.
+          </p>
+        </div>
+        <div>
+          <div class="grid grid-cols-2 gap-2 mt-5">
+            <img src="d:\FAM Project\MPK.JPG" alt="Dokumentasi 1" onclick="bukaFoto(this.src)" class="col-span-2 w-full h-36 sm:h-40 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\MPK 2.jpeg" alt="Dokumentasi 2" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\MPK 3.jpeg" alt="Dokumentasi 3" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+          </div>
+          <span class="inline-block mt-4 font-sans text-[11px] tracking-wider bg-[#2a2a33] text-gray-300 px-3 py-1.5 rounded-full">
+            PRESTASI 2
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-cardBg border border-[#2a2a33] rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-accentPurple hover:bg-cardHover flex flex-col justify-between">
+        <div>
+          <div class="text-3xl">🏆</div>
+          <h4 class="text-xl sm:text-[22px] leading-snug mt-4 mb-2 text-white">
+            Punya relasi orang-orang hebat
+          </h4>
+          <p class="text-[#aaa] leading-relaxed text-sm sm:text-[15px]">
+            Kalau kamu gak ninggalin aku, mungkin aku gak akan pernah ketemu mereka. Orang-orang yang ngajarin aku kalau aku pantas dihargai.
+            
+          </p>
+        </div>
+        <div>
+          <div class="grid grid-cols-2 gap-2 mt-5">
+            <img src="d:\FAM Project\RELASI 1.jpeg" alt="Dokumentasi 1" onclick="bukaFoto(this.src)" class="col-span-2 w-full h-36 sm:h-40 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\RELASI 2.jpeg" alt="Dokumentasi 2" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\RELASI 3.jpeg" alt="Dokumentasi 3" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+          </div>
+          <span class="inline-block mt-4 font-sans text-[11px] tracking-wider bg-[#2a2a33] text-gray-300 px-3 py-1.5 rounded-full">
+            PRESTASI 3
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-cardBg border border-[#2a2a33] rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-accentPurple hover:bg-cardHover flex flex-col justify-between">
+        <div>
+          <div class="text-3xl">💪</div>
+          <h4 class="text-xl sm:text-[22px] leading-snug mt-4 mb-2 text-white">
+            Versi Terbaik Diriku
+          </h4>
+          <p class="text-[#aaa] leading-relaxed text-sm sm:text-[15px]">
+            Lebih mandiri, lebih percaya diri, dan lebih lepas. Semua karena aku dipaksa sembuh. 
+            By the way aku masih suka nulis, dan aku nulis kisah kita di salah satu karya aku.
+          </p>
+        </div>
+        <div>
+          <div class="grid grid-cols-2 gap-2 mt-5">
+            <img src="d:\FAM Project\VER TERBAIK 1.JPG" alt="Dokumentasi 1" onclick="bukaFoto(this.src)" class="col-span-2 w-full h-36 sm:h-40 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\VER TERBAIK 2.jpeg" alt="Dokumentasi 2" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\VER TERBAIK 3.jpeg" alt="Dokumentasi 3" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+          
+          </div>
+          <span class="inline-block mt-4 font-sans text-[11px] tracking-wider bg-[#2a2a33] text-gray-300 px-3 py-1.5 rounded-full">
+            PRESTASI 4
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-cardBg border border-[#2a2a33] rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-accentPurple hover:bg-cardHover flex flex-col justify-between md:col-span-2 lg:col-span-1">
+        <div>
+          <div class="text-3xl">📚</div>
+          <h4 class="text-xl sm:text-[22px] leading-snug mt-4 mb-2 text-white">
+            Belajar Hal Baru
+          </h4>
+          <p class="text-[#aaa] leading-relaxed text-sm sm:text-[15px]">
+            Berbagai bahasa pemrograman, desain, bahasa baru. Semua aku pelajari supaya otak aku ini ga mikirin kamu terus. Dan web yang lagi kamu baca sekarang ini adalah salah satu karyaku.
+          </p>
+        </div>
+        <div>
+          <div class="grid grid-cols-2 gap-2 mt-5">
+            <img src="d:\FAM Project\bel hal baru 2.png" alt="Dokumentasi 1" onclick="bukaFoto(this.src)" class="col-span-2 w-full h-36 sm:h-40 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\hal baru 3.png" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+            <img src="d:\FAM Project\bel. hal baru 1.png" alt="Dokumentasi 3" onclick="bukaFoto(this.src)" class="w-full h-24 sm:h-28 object-cover rounded-xl cursor-pointer hover:opacity-80 transition bg-[#2a2a33]">
+          </div>
+          <span class="inline-block mt-4 font-sans text-[11px] tracking-wider bg-[#2a2a33] text-gray-300 px-3 py-1.5 rounded-full">
+            PRESTASI 5
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. PLOT TWIST (PENUTUP) -->
+  <section class="min-h-[85vh] flex flex-col justify-center items-center text-center px-10 py-20 bg-gradient-to-b from-darkBg to-[#2a0f1e]">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] leading-[1.15] max-w-3xl font-normal">
+      Tapi sejujurnya...<br>
+      <i class="text-accentPink">Setelah semua kesibukan itu,</i><br>
+      tetap kamu orangnya.
+    </h2>
+    
+    <p class="max-w-xl my-10 text-[#ccc] leading-[2.0] text-base sm:text-[18px] px-10 leading-relaxed">
+      <i class="text-white">Dua tahun ini</i> aku udah coba sibuk, aku udah coba sukses, dan  aku udah coba lupa.
+      Tapi di tengah semua pencapaian ini, nama yang masih aku cari tetap nama kamu.
+      Jadi makasih ya. Makasih udah ninggalin aku, sampai aku jadi sehebat ini. <br>
+      Dan maaf, sampai sekarang aku masih belum bisa bener-bener lupain kamu. <br>
+      Semua ini adalah suara hati yang udah aku pendam selama 2 tahun ini id. 
+      Tapi aku ga pernah berani untuk menyuarakan semua ini. 
+
+    </p>
+    
+    <a href="#" class="mt-3 bg-[#f5f5f5] hover:bg-accentPurple text-[#111] transition-colors duration-300 px-6 sm:px-7 py-3.5 rounded-full font-sans font-bold text-xs sm:text-sm inline-block shadow-lg">
+      — Dari Aku Yang Sudah Bertumbuh —
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-8 px-4 text-[#666] font-sans text-xs bg-[#2a0f1e]">
+    Dibuat dengan patah hati, diselesaikan dengan bangga. © 2026
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" onclick="this.classList.add('hidden'); this.classList.remove('flex')" class="fixed inset-0 bg-black/90 hidden justify-center items-center z-50 p-4 backdrop-blur-sm cursor-zoom-out">
+    <img id="lightbox-img" src="" alt="Preview" class="max-w-[95%] max-h-[85vh] rounded-xl shadow-2xl object-contain">
+  </div>
+
+  <script>
+    function toggleLagu(btn) {
+      const audio = document.getElementById('lagu');
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸ JEDA LAGU';
+        btn.classList.remove('bg-accentPurple');
+        btn.classList.add('bg-white');
+      } else {
+        audio.pause();
+        btn.textContent = '▶ PUTAR LAGU';
+        btn.classList.remove('bg-white');
+        btn.classList.add('bg-accentPurple');
+      }
+    }
+
+    function bukaFoto(src) {
+      const lightbox = document.getElementById('lightbox');
+      document.getElementById('lightbox-img').src = src;
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+    }
+  </script>
+</body>
+</html>

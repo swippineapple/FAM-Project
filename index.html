@@ -27,6 +27,12 @@
   </script>
 </head>
 <body class="bg-darkBg text-[#f5f5f5] font-serif overflow-x-hidden antialiased selection:bg-accentPurple selection:text-darkBg">
+  <script>
+  let pass = prompt("Masukin password:");
+  if(pass !== "FAMILYSM") {
+    document.body.innerHTML = "<h1>Link salah / akses ditolak</h1>";
+  }
+</script>
 
   <!-- LAGU -->
   <audio id="lagu" loop>
